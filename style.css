@@ -1,0 +1,45 @@
+/* Custom styles for better aesthetics and readability */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f7f9fc;
+}
+
+/* Styling for the navigation buttons */
+.nav-btn {
+    padding: 0.75rem 1rem; /* p-3 */
+    border-radius: 0.75rem; /* rounded-xl */
+    font-weight: 500; /* font-medium */
+    transition: all 0.2s ease; /* transition duration-200 */
+}
+
+.nav-btn:hover {
+    background-color: #4338ca; /* hover:bg-indigo-700 */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* hover:shadow-lg */
+}
+
+.nav-btn:active {
+    transform: scale(0.95); /* active:scale-95 */
+}
+
+/* Styling for container cards */
+.card {
+    background-color: white;
+    padding: 1.5rem; /* p-6 */
+    border-radius: 1rem; /* rounded-2xl */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06); /* shadow-xl */
+    transition: all 0.3s ease; /* transition duration-300 */
+    border: 1px solid #f3f4f6; /* border border-gray-100 */
+}
+
+.card:hover {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); /* hover:shadow-2xl */
+}
+
+/* Styling for the message box */
+#message-box {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 50;
+    min-width: 200px;
+}
